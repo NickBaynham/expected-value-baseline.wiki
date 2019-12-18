@@ -6,13 +6,13 @@ This class library can be used as-is or extended for your personal needs. It all
 
 You have two choices - you can copy the class library into your project and use it, or you could copy the Jar file and reference it as a dependency. To reference as a dependency you can copy the jar to a resources directory, then add the dependency to your POM file, something like:
 
-<dependency>
-    <groupId>org.example</groupId>
-    <artifactId>baseline-automation</artifactId>
-    <version>1.0-SNAPSHOT</version>
-    <scope>system</scope>
-    <systemPath>${project.basedir}/src/main/resources/baseline-automation.jar</systemPath>
-</dependency>
+`<dependency>`
+    `<groupId>org.example</groupId>`
+    `<artifactId>baseline-automation</artifactId>`
+    `<version>1.0-SNAPSHOT</version>`
+    `<scope>system</scope>`
+    `<systemPath>${project.basedir}/src/main/resources/baseline-automation.jar</systemPath>`
+`</dependency>`
 
 Then you can write your tests like this:
 
